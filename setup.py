@@ -1,6 +1,8 @@
 import re
 from setuptools import find_packages, setup
 
+import utils.transport
+import utils.session
 with open('retailcore_proto/__init__.py', 'rb') as f:
     version = str(eval(re.search(r'__version__\s+=\s+(.*)', f.read().decode('utf-8')).group(1)))
 
@@ -18,7 +20,7 @@ setup(
     classifiers=[
         'Development Status :: 4 - Beta',
         'Intended Audience :: RetailCore Developers',
-        'Licence :: OSI Approved :: Apache Software Licence',
+        'License :: OSI Approved :: Apache Software License',
         'Programming Language :: Python',
         'Programming Language :: Python :: 3',
         'Programming Language :: Python :: 3.8',
